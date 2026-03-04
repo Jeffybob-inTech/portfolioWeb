@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | James Mercer</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h1>James<br><span>Mercer</span></h1>
+
+    <nav>
+      <a href="index.html" class="link-subtle">Overview</a>
+      <a href="projects.html" class="link-subtle active">Projects</a>
+      <a href="about.html" class="link-subtle">About</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+    <section class="projects-page">
+
+      <header class="projects-hero">
+        <h2>Projects</h2>
+        <p>
+          These are not demos. Each project below represents a complete system:
+          user-facing interfaces, backend logic, and data visibility for owners.
+        </p>
+      </header>
+
+      <!-- ADVT PUBLIC -->
+      <section class="project-highlight">
+        <div class="project-text">
+          <h3>ADVT — Public Platform</h3>
+          <p class="project-summary">
+            Public-facing website for an autonomous drone delivery team at Virginia Tech,
+            designed for recruitment, transparency, and sponsor visibility.
+          </p>
+
+          <ul class="project-points">
+            <li>Mobile-first public site with build logs and livestreams</li>
+            <li>Admin-driven content updates (no redeploys)</li>
+            <li>Analytics focused on engagement, not vanity metrics</li>
+          </ul>
+
+          <div class="project-meta">
+            <span>HTML · CSS · JavaScript · Supabase · LocalStorage</span>
+          </div>
+
+          <a class="link-primary" href="https://advt-alpha.vercel.app/" target="_blank">
+            View Live Site →
+          </a>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/advt.png" alt="ADVT public site screenshot">
+        </div>
+      </section>
+
+      <!-- ADVT DASHBOARD -->
+      <section class="project-highlight">
+        <div class="project-text">
+          <h3>ADVT — Operations Dashboard</h3>
+          <p class="project-summary">
+            Internal admin dashboard used to manage safety logs, analytics,
+            livestreams, and communications.
+          </p>
+
+          <ul class="project-points">
+            <li>Role-based authentication and admin permissions</li>
+            <li>Custom analytics without third-party trackers</li>
+            <li>PDF exports and internal reporting tools</li>
+          </ul>
+
+          <div class="project-meta">
+            <span>Node.js · Express · Supabase · Auth · Analytics</span>
+          </div>
+
+          <a class="link-primary" href="https://advt-dashboard.vercel.app/dashboard.html" target="_blank">
+            View Dashboard →
+          </a>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/advt-dashboard.png" alt="ADVT dashboard screenshot">
+        </div>
+      </section>
+
+      <!-- PEBBLE -->
+      <section class="project-highlight">
+        <div class="project-text">
+          <h3>Pebble</h3>
+          <p class="project-summary">
+            Gamified learning platform that turns notes into quizzes and multiplayer
+            games, with progress tracking and rewards.
+          </p>
+
+          <ul class="project-points">
+            <li>AI-generated practice quizzes</li>
+            <li>Multiplayer study games with shared state</li>
+            <li>Persistent progress and incentive systems</li>
+          </ul>
+
+          <div class="project-meta">
+            <span>Full-stack Web · AI APIs · Game Logic · Socket.io</span>
+          </div>
+
+          <a class="link-primary" href="https://pebble-eight.vercel.app/" target="_blank">
+            View Project →
+          </a>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/pebble.png" alt="Pebble screenshot">
+        </div>
+      </section>
+
+      <!-- TRIVIA -->
+      <section class="project-highlight archived">
+        <div class="project-text">
+          <h3>Multiplayer Personal Finance Trivia</h3>
+          <p class="project-summary">
+            Real-time multiplayer trivia game focused on financial literacy.
+            This project has been shut down.
+          </p>
+
+          <ul class="project-points">
+            <li>Server-authoritative multiplayer state</li>
+            <li>Session-based game logic</li>
+            <li>Built, launched, and intentionally discontinued</li>
+          </ul>
+
+          <div class="project-meta">
+            <span>Real-time Systems · Multiplayer Logic</span>
+          </div>
+
+          <span class="archived-label">
+            Project Shut Down
+          </span>
+        </div>
+
+        <div class="project-media">
+          <img src="assets/trivia.png" alt="Trivia game screenshot">
+        </div>
+      </section>
+
+    </section>
+  </main>
+
+</body>
+</html>
